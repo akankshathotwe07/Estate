@@ -1,16 +1,36 @@
-# React + Vite
+🏡 Real Estate Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Real Estate Website built using React, Tailwind CSS, and Framer Motion.
+This project showcases a clean UI, smooth animations, and a user-friendly experience for exploring properties.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+⚡ Fully responsive design (Mobile + Tablet + Desktop)
 
-## React Compiler
+🎨 Modern UI using Tailwind CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🎬 Smooth animations with Framer Motion
 
-## Expanding the ESLint configuration
+🏠 Hero section with background image
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📊 About section with statistics
+
+🏗️ Projects/Properties showcase
+
+💬 Testimonials section
+
+📩 Contact section
+
+🔗 Navigation with smooth scrolling
+
+👩‍💻 Author
+
+Akanksha
+
+💼 Aspiring Full Stack Developer
+
+🔗 GitHub: https://github.com/akankshathotwe07
+
+💡 Note
+
+This project is built for learning and portfolio purposes to demonstrate modern frontend development skills using React and Tailwind CSS.
